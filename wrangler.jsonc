@@ -18,15 +18,13 @@
     "head_sampling_rate": 1,
     "redact_query_string": false,
     "logs": {
-      "enabled": true,
-      "head_sampling_rate": 1,
+      "enabled": false,
       "invocation_logs": true,
-      "persist": true
+      "persist": false
     },
     "traces": {
-      "enabled": true,
-      "head_sampling_rate": 1,
-      "persist": true
+      "enabled": false,
+      "persist": false
     },
     "issue_detection": {
       "enabled": true
